@@ -1,16 +1,34 @@
-## Hi there 👋
+# 📊 Banknifty Expert
 
-<!--
-**tradersahilsingh/tradersahilsingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to Banknifty Expert.
 
-Here are some ideas to get you started:
+We focus on stock-market research, trading data analysis and educational
+projects related to NIFTY, BANKNIFTY and options.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 What We Cover
+
+- NIFTY & BANKNIFTY market analysis
+- Options-chain research
+- Technical analysis
+- Trading data analysis
+- Backtesting & quantitative research
+- Risk-management education
+
+## 🚀 Projects
+
+📈 NIFTY Market Analysis  
+📊 BANKNIFTY Data Analysis  
+🔢 Options Chain Analysis  
+🤖 Trading Strategy Backtesting  
+📉 Technical Indicators Research
+
+## ⚠️ Risk Disclaimer
+
+Trading and investing in securities involves market risk. Information
+provided through this profile is for research and educational purposes and
+should not be considered a guarantee of returns.
+
+## 📩 Contact
+
+For business enquiries and service information, please use our official
+contact 8468081689
